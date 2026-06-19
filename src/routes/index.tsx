@@ -786,10 +786,10 @@ function Contact() {
                 <div className="text-[10px] uppercase tracking-widest text-muted-foreground">Follow</div>
                 <div className="mt-3 flex gap-2">
                   {[
-                    { i: LinkedinIcon, l: "LinkedIn" },
+                    { i: LinkIcon, l: "LinkedIn" },
                     { i: Globe, l: "Behance" },
-                    { i: Facebook, l: "Facebook" },
-                    { i: Youtube, l: "YouTube" },
+                    { i: Sparkles, l: "Facebook" },
+                    { i: Play, l: "YouTube" },
                   ].map((s) => (
                     <a key={s.l} href="#" aria-label={s.l} className="grid h-10 w-10 place-items-center rounded-full glass transition hover:bg-primary hover:text-primary-foreground">
                       <s.i className="h-4 w-4" />
