@@ -2,9 +2,9 @@ import { createFileRoute } from "@tanstack/react-router";
 import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import {
-  ArrowUpRight, Mail, MapPin, Phone, Linkedin, Facebook, Youtube, Globe,
+  ArrowUpRight, Mail, MapPin, Phone, Globe,
   Menu, X, Play, Sparkles, Compass, Lightbulb, Film, Layers,
-  PenTool, Palette, Video, Megaphone, Package, Share2, BookOpen, Camera, Quote, Linkedin as LinkedinIcon,
+  PenTool, Palette, Video, Megaphone, BookOpen, Camera, Quote, Link as LinkIcon,
 } from "lucide-react";
 import { Counter } from "@/components/Counter";
 import portrait from "@/assets/portrait.jpg";
